@@ -1,0 +1,239 @@
+body {
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  background:lightblue;
+
+  color: #333;
+
+}
+
+/* Sidebar */
+
+.sidebar {
+
+  height: 100%;
+
+  width: 220px;
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  background:pink;
+
+  padding-top: 30px;
+
+  transition: transform 0.3s ease;
+
+}
+
+.sidebar h2 {
+
+  color: #fff;
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+}
+
+.sidebar a {
+
+  display: block;
+
+  color: #ddd;
+
+  padding: 12px;
+
+  text-decoration: none;
+
+  text-align: center;
+
+  transition: background 0.2s ease;
+
+}
+
+.sidebar a:hover,
+
+.sidebar a.active {
+
+  background:blue;
+
+  color: #fff;
+
+}
+
+/* Content */
+
+.content {
+
+  margin-left: 220px;
+
+  padding: 30px;
+
+}
+
+section {
+
+  padding: 40px 20px;
+
+  margin-bottom: 40px;
+
+  background:lightpurple;
+
+  border-radius: 10px;
+
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+
+}
+
+h2 {
+
+  color: #0077b6;
+
+  margin-bottom: 20px;
+
+  text-align: center;
+
+}
+
+.profile {
+
+  text-align: center;
+
+}
+
+.profile img {
+
+  width: 140px;
+
+  border-radius: 50%;
+
+  margin-bottom: 15px;
+
+}
+
+.skills, .projects {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+
+  gap: 15px;
+
+}
+
+.card {
+
+  background:lightgreen;
+
+  padding: 15px;
+
+  border-radius: 8px;
+
+  text-align: center;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
+
+}
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  max-width: 400px;
+
+  margin: auto;
+
+}
+
+input, textarea {
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+button {
+
+  padding: 12px;
+
+  background:orange;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background:red;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 15px;
+
+  background:red;
+
+  color: #fff;
+
+  margin-left: 220px;
+
+}
+
+/* Mobile Styles */
+
+@media (max-width: 768px) {
+
+  .sidebar {
+
+    width: 100%;
+
+    height: auto;
+
+    position: relative;
+
+  }
+
+  .content {
+
+    margin-left: 0;
+
+  }
+
+  footer {
+
+    margin-left: 0;
+
+  }
+
+}
